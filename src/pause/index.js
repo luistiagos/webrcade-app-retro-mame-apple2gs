@@ -7,7 +7,6 @@ import { Apple2GsSettingsEditor } from './settings';
 import {
   AchievementsScreen,
   CustomPauseScreen,
-  EditorScreen,
   EmojiEventsWhiteImage,
   GamepadWhiteImage,
   KeyboardWhiteImage,
@@ -19,6 +18,7 @@ import {
   SettingsAppWhiteImage,
   TEXT_IDS,
   achievements,
+  ViewControlsEditor,
 } from '@webrcade/app-common';
 
 export class EmulatorPauseScreen extends Component {
@@ -134,7 +134,7 @@ export class EmulatorPauseScreen extends Component {
           />
         ) : null}
         {mode === ModeEnum.CONTROLS ? (
-          <EditorScreen
+          <ViewControlsEditor
             onClose={closeCallback}
             tabs={[
               { image: GamepadWhiteImage, label: Resources.getText(TEXT_IDS.GAMEPAD_CONTROLS), content: <GamepadControlsTab emulator={emulator} /> },
